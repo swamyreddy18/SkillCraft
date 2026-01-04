@@ -1,0 +1,11 @@
+accident_id,location,road_condition,weather,time_of_day,severity,vehicles_involved
+1,Hyderabad,Dry,Clear,Morning,Minor,2
+2,Bangalore,Wet,Rainy,Evening,Major,3
+3,Chennai,Dry,Clear,Night,Minor,1
+4,Delhi,Wet,Fog,Morning,Major,4
+5,Mumbai,Dry,Clear,Afternoon,Minor,2
+6,Hyderabad,Wet,Rainy,Night,Major,3
+7,Delhi,Dry,Clear,Evening,Minor,2
+8,Bangalore,Wet,Rainy,Morning,Major,4
+9,Chennai,Dry,Clear,Afternoon,Minor,1
+10,Mumbai,Wet,Rainy,Evening,Major,3
